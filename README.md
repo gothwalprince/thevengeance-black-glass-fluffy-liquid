@@ -24,6 +24,10 @@
 
 ![Icon Grid Showcase](assets/icon_showcase.png)
 
+### ⚪ Circle Edition Showcase
+
+![Circle Icon Grid Showcase](assets/circle_showcase.png)
+
 </div>
 
 ---
