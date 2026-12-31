@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.3.5",
+  "versionCode": 13,
+  "versionName": "1.3.6",
   "packageId": "com.thevengeance.blackglass.fluffyliquid.debug",
-  "apkUrl": "https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/download/v1.3.5/app-debug.apk",
-  "changelog": "• Verified live GitHub Releases in-app OTA update flow\n• Unique thevengeance package & request ZIP naming\n• 1,382 quality-verified icons & 431 appfilter mappings"
+  "apkUrl": "https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/download/v1.3.6/app-debug.apk",
+  "changelog": "• Separated OnePlus/ColorOS Photos (gallery) from Google Photos (photos)\n• Fixed Kotak 811 mapping (kotak811)\n• Le Dash ke Phiri phayrr kaa ye le\n• 1,382 quality-verified monochrome icons & 437 appfilter mappings"
 }
