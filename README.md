@@ -6,12 +6,13 @@
 
 **Strictly monochrome `#000000` OLED icon pack crafted with cool-charcoal micro-fur & smoked liquid-glass squircles.**
 
+[![Circle Edition](https://img.shields.io/badge/Circle%20Edition-v1.3.7--circle-DCE0E6?style=for-the-badge&labelColor=1A1C20)](https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/tag/v1.3.7-circle)
 [![Latest Release](https://img.shields.io/badge/Release-v1.3.7-DCE0E6?style=for-the-badge&labelColor=1A1C20)](https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/latest)
 [![Icons](https://img.shields.io/badge/Icons-1%2C795%2B-DCE0E6?style=for-the-badge&labelColor=1A1C20)](#-features)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2036)-DCE0E6?style=for-the-badge&labelColor=1A1C20)](#-download--install)
 [![Telegram](https://img.shields.io/badge/Telegram-%40gothwalprince-DCE0E6?style=for-the-badge&labelColor=1A1C20)](https://t.me/gothwalprince)
 
-[Download APK](https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/latest) • [Supported Launchers](#-supported-launchers) • [Icon Request](#-icon-requests) • [Changelog](#-whats-new-in-v136)
+[Download APK](https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/latest) • [Download Circle APK](https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/tag/v1.3.7-circle) • [Supported Launchers](#-supported-launchers) • [Icon Request](#-icon-requests) • [Changelog](#-whats-new-in-v136)
 
 </div>
 
