@@ -6,8 +6,8 @@
 
 **Strictly monochrome `#000000` OLED icon pack crafted with cool-charcoal micro-fur & smoked liquid-glass squircles.**
 
-[![Latest Release](https://img.shields.io/badge/Release-v1.3.6-DCE0E6?style=for-the-badge&labelColor=1A1C20)](https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/latest)
-[![Icons](https://img.shields.io/badge/Icons-1%2C382%2B-DCE0E6?style=for-the-badge&labelColor=1A1C20)](#-features)
+[![Latest Release](https://img.shields.io/badge/Release-v1.3.7-DCE0E6?style=for-the-badge&labelColor=1A1C20)](https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/latest)
+[![Icons](https://img.shields.io/badge/Icons-1%2C795%2B-DCE0E6?style=for-the-badge&labelColor=1A1C20)](#-features)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2036)-DCE0E6?style=for-the-badge&labelColor=1A1C20)](#-download--install)
 [![Telegram](https://img.shields.io/badge/Telegram-%40gothwalprince-DCE0E6?style=for-the-badge&labelColor=1A1C20)](https://t.me/gothwalprince)
 
@@ -70,12 +70,12 @@ Missing an icon on your home screen?
 
 ---
 
-## 🆕 What's New in v1.3.6
+## 🆕 What's New in v1.3.7
 
-- Separated **OnePlus / ColorOS Gallery** (`gallery`) from **Google Photos** (`photos`) so both apps display distinct icons.
-- Fixed **Kotak 811** Play Store package mapping (`com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge` → `kotak811`).
-- Le Dash ke Phiri phayrr kaa ye le (custom **Free Fire** icon updated).
-- **1,382** quality-verified dark-charcoal icons and **437** `appfilter.xml` mappings.
+- Expanded library to **1,795** quality-verified dark-charcoal icons (`+413` new icons, **495** `appfilter.xml` mappings).
+- Separated **Google Files** (`files`) from **OnePlus / ColorOS / Oppo / HeyTap File Manager** (`file_manager`).
+- Separated **Google Photos** (`photos`) from **OnePlus / ColorOS / Oppo / HeyTap Gallery** (`gallery`).
+- Le Dash ke Phiri phayrr kaa ye le (custom **Free Fire** & **Free Fire MAX** icon).
 
 ---
 
