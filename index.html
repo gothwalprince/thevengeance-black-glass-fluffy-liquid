@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Glass Fluffy Liquid — Monochrome OLED Icon Pack</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --card: #1A1C20;
+      --glass: rgba(66, 70, 77, 0.36);
+      --silver: #DCE0E6;
+      --muted: #8E949E;
+      --border: rgba(220, 224, 230, 0.14);
+      --rim: rgba(220, 224, 230, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--silver);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 36px 20px 72px; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 18px; border-radius: 999px;
+      background: rgba(26, 28, 32, 0.85);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(18px);
+      margin-bottom: 40px;
+    }
+    .brand { font-weight: 700; font-size: 15px; letter-spacing: -0.2px; }
+    .nav-links { display: flex; gap: 16px; font-size: 13px; color: var(--muted); }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--silver); }
+    .hero {
+      text-align: center; padding: 36px 24px;
+      border-radius: 28px;
+      background: linear-gradient(155deg, rgba(32, 35, 41, 0.85), rgba(14, 16, 19, 0.95));
+      border: 1px solid var(--border);
+      box-shadow: inset 1px 1px 0 var(--rim);
+    }
+    .badge {
+      display: inline-block; padding: 5px 14px; border-radius: 999px;
+      background: var(--glass); border: 1px solid var(--border);
+      font-size: 12px; font-weight: 600; letter-spacing: 0.4px; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(30px, 5vw, 48px); letter-spacing: -1px; margin-bottom: 12px; }
+    .sub { color: var(--muted); max-width: 620px; margin: 0 auto 28px; font-size: 16px; }
+    .stats {
+      display: flex; justify-content: center; gap: 28px; flex-wrap: wrap;
+      margin-bottom: 28px; color: var(--muted); font-size: 13px;
+    }
+    .stats strong { color: var(--silver); font-size: 18px; display: block; }
+
+    /* Shape Toggle */
+    .toggle-wrap {
+      display: inline-flex; padding: 5px; border-radius: 999px;
+      background: #0D0F12; border: 1px solid var(--border); margin-bottom: 26px;
+    }
+    .toggle-btn {
+      border: none; background: transparent; color: var(--muted);
+      padding: 10px 20px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      cursor: pointer; transition: all 0.2s ease;
+    }
+    .toggle-btn.active {
+      background: var(--silver); color: #000000;
+    }
+
+    /* Live Preview Grid */
+    .preview-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(74px, 1fr));
+      gap: 16px; max-width: 660px; margin: 0 auto 28px; padding: 20px;
+      background: #000000; border-radius: 24px; border: 1px solid var(--border);
+    }
+    .preview-tile {
+      width: 100%; aspect-ratio: 1; object-fit: cover;
+      border-radius: 22.7%; transition: border-radius 0.28s cubic-bezier(.22,1,.36,1), transform 0.2s ease;
+    }
+    .preview-tile.circle { border-radius: 50%; }
+    .preview-tile:hover { transform: scale(1.06); }
+
+    /* Download Cards */
+    .cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px; margin-top: 28px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 26px; padding: 24px; text-align: left;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card h3 { font-size: 18px; margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 20px; border-radius: 999px; font-weight: 600; font-size: 14px;
+      text-decoration: none; transition: opacity 0.2s ease;
+    }
+    .btn-primary { background: var(--silver); color: #000000; }
+    .btn-ghost { background: var(--glass); color: var(--silver); border: 1px solid var(--border); }
+    .btn:hover { opacity: 0.9; }
+    .footer {
+      text-align: center; margin-top: 52px; color: var(--muted); font-size: 12.5px;
+    }
+    .footer a { color: var(--silver); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div class="brand">Black Glass Fluffy Liquid</div>
+      <div class="nav-links">
+        <a href="https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid">GitHub</a>
+        <a href="https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases">Releases</a>
+        <a href="https://t.me/gothwalprince">@gothwalprince</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="badge">v1.3.7 • PURE #000000 OLED</div>
+      <h1>Black Glass Fluffy Liquid</h1>
+      <p class="sub">
+        Cool-charcoal micro-fur &amp; smoked liquid-glass icons built for pure OLED screens, ColorOS 17, OxygenOS, and custom Android launchers.
+      </p>
+
+      <div class="stats">
+        <div><strong>1,795+</strong>Verified Icons</div>
+        <div><strong>492+</strong>App Mappings</div>
+        <div><strong>API 36</strong>Android 8.0+</div>
+      </div>
+
+      <div class="toggle-wrap" role="tablist">
+        <button class="toggle-btn active" id="btn-squircle" onclick="setShape('squircle')">Rounded Square</button>
+        <button class="toggle-btn" id="btn-circle" onclick="setShape('circle')">Circular</button>
+      </div>
+
+      <div class="preview-grid" id="preview-grid">
+        <img class="preview-tile" src="icons/gmail.webp" alt="Gmail" />
+        <img class="preview-tile" src="icons/chrome.webp" alt="Chrome" />
+        <img class="preview-tile" src="icons/youtube.webp" alt="YouTube" />
+        <img class="preview-tile" src="icons/spotify.webp" alt="Spotify" />
+        <img class="preview-tile" src="icons/instagram.webp" alt="Instagram" />
+        <img class="preview-tile" src="icons/whatsapp.webp" alt="WhatsApp" />
+        <img class="preview-tile" src="icons/netflix.webp" alt="Netflix" />
+        <img class="preview-tile" src="icons/gemini.webp" alt="Gemini" />
+        <img class="preview-tile" src="icons/github.webp" alt="GitHub" />
+        <img class="preview-tile" src="icons/notion.webp" alt="Notion" />
+        <img class="preview-tile" src="icons/discord.webp" alt="Discord" />
+        <img class="preview-tile" src="icons/free_fire.webp" alt="Free Fire" />
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div>
+            <h3>Rounded Square Edition</h3>
+            <p>Signature 22.7% Notion-squircle silhouette tuned for ColorOS 17, OxygenOS, Lawnchair, and Nova Launcher.</p>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases/download/v1.3.7/app-debug.apk">
+            Download Squircle APK (v1.3.7)
+          </a>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Circular Edition</h3>
+            <p>Round adaptive/circular icon variant for Pixel, Nothing OS, and circular launcher setups. (You can also apply a circular mask in Nova/Lawnchair.)</p>
+          </div>
+          <a class="btn btn-ghost" href="https://github.com/gothwalprince/thevengeance-black-glass-fluffy-liquid/releases">
+            Coming Soon • View All Releases
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with 🖤 by <a href="https://github.com/gothwalprince">@gothwalprince</a> (thevengeance)</p>
+      <p style="margin-top:6px;">© 2026 gothwalprince (thevengeance). All Rights Reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setShape(shape) {
+      const tiles = document.querySelectorAll('.preview-tile');
+      const sqBtn = document.getElementById('btn-squircle');
+      const ciBtn = document.getElementById('btn-circle');
+      tiles.forEach(t => {
+        if (shape === 'circle') t.classList.add('circle');
+        else t.classList.remove('circle');
+      });
+      sqBtn.classList.toggle('active', shape === 'squircle');
+      ciBtn.classList.toggle('active', shape === 'circle');
+    }
+  </script>
+</body>
+</html>
